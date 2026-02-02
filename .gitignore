@@ -1,0 +1,8 @@
+Anaconda3-2025.12-1-MacOSX-arm64.sh
+archive/
+.ipynb_checkpoints/
+.env
+.DS_Store
+.idea/
+.venv/
+__pycache__/
